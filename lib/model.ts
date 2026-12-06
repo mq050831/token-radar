@@ -432,7 +432,7 @@ export function farmSteps(p: SnapshotProtocol, age: number | null): FarmStep[] {
       time: '10 minutes',
     },
     {
-      text: `Make one qualifying action each week, such as ${weekly}, and keep a different week from the last.`,
+      text: `Make one qualifying action each week, such as ${weekly}, and vary it from week to week.`,
       cost: 'about $2 of gas a week',
       time: '10 minutes a week',
     },
